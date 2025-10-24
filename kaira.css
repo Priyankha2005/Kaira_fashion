@@ -1,0 +1,308 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.background{
+    background-color: rgb(241, 241, 240);
+}
+.heading{
+    padding: 20px;
+    font-size: 35px;
+    font-family: "Luckiest Guy", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+.title{
+    background-color: rgb(241, 241, 240);
+    height: 1100px;
+}
+.newcollection{
+    margin-left:440px;
+    font-size: 75px;
+    padding: 60px;
+    font-family: "Winky Rough", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+.headingpara{
+    text-align: center;
+    width: 600px;
+    margin-left: 450px;
+    font-family: "Caveat", cursive;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    color: gray;
+    font-size: 20px;
+}
+.picture1{
+    position: relative;
+    display: flex;
+    background-color: rgb(241, 241, 240);
+}
+.pic1{
+    margin-left: 60px;
+    margin-top: 67px;
+    height: 495px;      
+    width: 390px;
+}
+.pic1:hover{
+    height: 480px;
+    width: 375px;
+    transition: height 0.5s, width 0.5s;
+}
+.name1{
+    padding-left:60px;
+    font-size: 20px;
+}
+.line{
+    width: 240px;
+    margin-left: 60px;
+}   
+.para1{
+   padding-left:60px;
+   width:390px;
+   padding-top:15px;
+   color: grey;
+   font-size: 18px;
+}
+.discover{
+    padding-left: 60px;
+    padding-top: 15px;
+}
+.line2{
+    width: 120px;
+    margin-left: 60px;
+}
+.content1{
+    position: absolute;
+    top:590px;
+}
+.picturetwo{
+    display: flex;
+    margin-top: 130px;
+}
+.iconname{
+    margin-top: 15px;
+    margin-left: 100px;
+    font-size: 30px;
+}
+.iconpara{
+    margin-top: 15px;
+    width: 290px;
+    margin-left:70px ;
+    font-size: 20px;
+    color: grey;
+}
+.icon{
+    margin-left: 190px;
+    font-size: 30px;
+    color: grey;
+}
+.ournewarrivals{
+    margin-left: 80px;
+    margin-top: 100px;
+}
+.picture3{
+    display:flex;
+    gap: 40px;
+    margin-left: 80px;
+    padding-top: 50px;
+}
+.pic2{
+    height: 410px;      
+    width: 295px;
+}
+.para2{
+     margin-top: 20px;
+     font-size: 20px;
+     color: gray;
+}
+.rs{
+    margin-top: 20px;
+    font-size: 20px;
+}
+.container:hover{
+    height: 500px;
+    width: 280px;
+    transition: 0.5s;
+}
+.container{
+  flex: 1;
+}
+.pic2:hover{
+    height: 390px;
+    width: 280px;
+transition: 0.5s; 
+}
+.background2{
+    background-color: rgb(241, 241, 240);
+    margin-top: 60px;
+}
+.boximg{
+    margin-left: 110px;
+    display: flex; 
+}
+.bigimg{
+    margin-top: 130px;
+    height: 630px; 
+    margin-bottom: 130px; 
+}
+.winter{
+    background-color: white;
+    height: 630px;
+    width:650px ;
+    margin-top: 130px;
+}
+.bighead{
+    margin-top: 150px;
+    margin-left: 130px;
+    margin-bottom: 0px;
+    font-size: 40px;
+}
+.bigpara{
+    padding-top: 30px;
+    width: 500px;
+    margin-left:70px ;
+    font-size: 17px;
+    letter-spacing: 2px;
+    color: grey;
+}
+.shop{
+    margin-left: 70px;
+    margin-top: 50px;
+    background-color: black;
+    color: white;
+    width: 150px;
+    padding: 10px;
+}
+.read{
+    margin-top: 60px;
+    margin-left: 100px;
+}
+.picture4{
+    display: flex;
+    gap: 50px;
+    padding-left: 100px;
+    padding-top: 50px;
+} 
+.pic4{
+    height: 410px;
+    width: 295px;
+}
+.container2{
+    border: 1px solid black;
+    height: 410px;
+    width: 295px;
+}
+
+.name2{
+    margin-top: 30px;
+    font-size: 20px;
+     color: gray;
+}
+.rs2{
+    margin-top: 20px;
+    font-size: 20px;
+}
+.background3{
+   background-color: rgb(241, 241, 240);
+   margin-top: 100px;
+   height: 700px;
+}
+.sign{
+    margin-left: 500px;
+    padding-top: 100px;
+    font-weight: 400;
+    font-style: normal;
+}
+.label1{
+    width: 800px;
+    margin-left: 350px;
+    margin-top: 90px;
+    padding: 15px;
+    font-size: 20px;
+}
+.label2{
+    width: 830px;
+    margin-top: 20px;
+    margin-left: 350px;
+    padding: 15px;
+    background-color: black;
+    color: white;
+    font-size: 20px;
+}   
+.images{
+    display: flex;
+}
+.six{
+    height: 253px;
+    margin-top: 130px;
+}
+.footer{
+    display: flex;
+    margin-left: 120px;
+    margin-top: 100px;
+}
+.footerhead{
+    font-size: 35px;
+}
+.footerpara{
+    width: 300px;
+    margin-top: 30px;
+    color: grey;
+    font-size: 20px;
+}
+.quick{
+    margin-left: 100px;
+}
+.top{
+    font-size: 25px;
+}
+.home5{
+    margin-top: 30px;
+}
+.home{
+    margin-top: 5px;
+}
+.contactus{
+    margin-left: 100px;
+}
+ .info{
+    margin-left: 200px;
+}
+.track5{
+    margin-top: 30px;
+}
+.track{
+    margin-top: 5px;
+}
+.us{
+    margin-top: 30px;
+}
+.qus{
+    font-size: 20px;
+    width: 300px;
+    color: grey;
+}
+.com{
+    font-size: 20px;
+    margin-top: 9px;
+}
+.num{
+    margin-top: 10px;
+     font-size: 20px;
+     color: grey;
+}
+.phone{
+    font-size: 20px;
+    margin-top: 9px;
+    margin-bottom: 200px;
+}
+.menu_pic1,.menu_pic2,.menu_pic3{
+    flex: 1;
+}
+.container:hover .add .hearticon i{
+    display: block !important;
+}
